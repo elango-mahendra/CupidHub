@@ -1,5 +1,5 @@
 
-# 💖 My Love App - Full Stack Relationship Diary
+# 💖 CupidHub(My Love App) - Full Stack Relationship Diary
 
 A personalized full-stack relationship journaling and memory app, built with ❤️ using **React**, **Tailwind**, **Vite**, **Node.js**, **Express**, and **MongoDB**. Designed for couples to document love quotes, special dates, galleries, and memories — all in a secure, elegant, and responsive interface.
 
@@ -70,8 +70,8 @@ loveapp/
 ### 🔮 Clone Both Repositories
 
 ```bash
-git clone https://github.com/lokeshvivek2511/loveapp.git
-git clone https://github.com/lokeshvivek2511/loveapp-backend.git
+git clone https://github.com/elango-mahendra/CupidHub.git
+git clone https://github.com/elango-mahendra/CupidHub.git
 ```
 
 ---
@@ -151,10 +151,10 @@ netlify dev
 
 ## 📬 Contact
 
-* 🧑‍💻 Developer: **Lokeshwaran V**
-* 📧 Email: [lokeshvlw2004@gmail.com](mailto:lokeshvlw2004@gmail.com)
-* 🔗 LinkedIn: [linkedin.com/in/lokeshwaran-v-680827257](https://linkedin.com/in/lokeshwaran-v-680827257)
-* 💻 GitHub: [@lokeshvivek2511](https://github.com/lokeshvivek2511)
+* 🧑‍💻 Developer: **ELANGO M**
+* 📧 Email: [elangomahendran2003@gmail.com](mailto:elangomahendran2003@gmail.com)
+* 🔗 LinkedIn: [linkedin.com/in/elango-mahendran](https://linkedin.com/in/elango-mahendran)
+* 💻 GitHub: [@elango-mahendra](https://github.com/elango-mahendra)
 
 ---
 
@@ -164,5 +164,5 @@ This project is for personal use and educational demonstration. Reach out for co
 
 ---
 
-> ❤️ Crafted with love, for love — by **Lokeshwaran V**
+> ❤️ Crafted with love, for love — by **ELANGO M**
 
